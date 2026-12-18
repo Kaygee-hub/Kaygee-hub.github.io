@@ -1,32 +1,33 @@
-# Kgaogelo Lekhuleni — Portfolio
+Kgaogelo Excellent Lekhuleni
 
-A responsive, static personal portfolio built with HTML, CSS and JavaScript. The site includes a downloadable CV, project summaries, credentials, and recruiter contact links.
+I'm an aspiring software developer with a strong interest in AI, robotics and IoT. I'm studying Information Technology and Computer Science at Mopani TVET College and enjoy building projects that connect software with physical hardware.
 
-## Preview locally
+I'm also the Founder and CEO of KICT Software and the founder of KICT Academy, where I help introduce school learners to programming and robotics.
 
-Open `index.html` in your browser. For a local server, run `python -m http.server 8000` in this folder and visit `http://localhost:8000`.
+## My portfolio
 
-## Publish with GitHub Pages
+Visit **[kaygee-hub.github.io](https://kaygee-hub.github.io/)** to see my projects, skills, education and achievements. You can also download my CV or contact me about an opportunity.
 
-1. Create a public GitHub repository named `YOUR-USERNAME.github.io` for a site at `https://YOUR-USERNAME.github.io`. You can also use an ordinary repository name for a project site.
-2. Upload or push all files in this folder to the repository's `main` branch, including the `assets` folder and `.nojekyll`.
-3. In the repository, open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then select `main` and `/ (root)` and save.
-4. Wait for the Pages deployment to finish and open the URL shown in the Pages settings.
+## Projects
 
-For a new local Git repository, the following commands can be used after creating the empty repository on GitHub. Replace the example URL with your repository URL.
+- **Smart Campus Attendance System** — Uses Python and OpenCV to detect presence, with RFID cards as a fallback for attendance recording.
+- **Real-Time Hand Tracking & LED Control** — Uses MediaPipe and OpenCV to track hands and control LEDs through an Arduino Uno R4 WiFi.
+- **KICT Conveyor Color Sorting System** — An Arduino prototype that detects objects, reads their colors and sorts them using a servo.
+- **Kaygee_Bot** — A four-wheel autonomous rover that navigates mazes. It won the autonomous racing event at Robo Rumble 2026.
 
-```powershell
-git add .
-git commit -m "Add personal portfolio"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io.git
-git push -u origin main
-```
+## What I work with
 
-## Edit content
-
-Edit `index.html` for text, links and projects, `styles.css` for the design, and `script.js` for the mobile menu and contact form. The photo and CV are in `assets/`.
+- Python and C++
+- OpenCV and MediaPipe
+- Arduino, ESP32 and Raspberry Pi
+- Sensors, motors, servos and I2C displays
 
 The contact form opens the visitor's email application with a prefilled message. It does not send mail automatically or store submissions. Direct email and telephone links are also provided.
 
 The published site exposes the included CV, photo, email address and phone number publicly. Review these details before publishing.
+
+Get in touch
+
+- [LinkedIn](https://www.linkedin.com/in/kgaogelo-lekhuleni-28430b366)
+- [KICT Software](https://kict-software.co.za)
+- [Email me](
